@@ -20,6 +20,9 @@ Maintained by **[Micro Ohm Electronics](https://microohm-eg.com)** (Cairo, Egypt
 | 04 | **2WD Smart Robot Car Motor Control** | Arduino UNO R3 | L298N Dual H-Bridge Motor Driver, 2WD Kit | [`04-l298n-2wd-robot-car`](./04-l298n-2wd-robot-car/) |
 | 05 | **Servo Angle Sweep & Serial Position Control** | Arduino UNO R3 | TowerPro SG90 180° Micro Servo | [`05-servo-sg90-sweep-control`](./05-servo-sg90-sweep-control/) |
 | 06 | **ESP32 Wi-Fi Relay Web Controller** | ESP32 / ESP32-C3 | ESP32 Dev Module, 5V 1-Channel SSR Relay | [`06-esp32-wifi-relay-web-control`](./06-esp32-wifi-relay-web-control/) |
+| 07 | **ESP32-C6 SuperMini Wi-Fi 6 & RGB Starter** | ESP32-C6 SuperMini | Wi-Fi 6, BLE 5.3, Zigbee/Thread, Onboard RGB | [`07-esp32-c6-supermini-wifi6-rgb`](./07-esp32-c6-supermini-wifi6-rgb/) |
+| 08 | **ESP32-S3 SuperMini Dual-Core & 2MB PSRAM** | ESP32-S3 SuperMini | Dual-Core 240MHz, 2MB PSRAM, Native USB OTG | [`08-esp32-s3-supermini-psram`](./08-esp32-s3-supermini-psram/) |
+| 09 | **TB6612FNG Dual MOSFET Motor Driver Robot** | Arduino UNO / ESP32 | TB6612FNG Dual H-Bridge (L298N Upgrade) | [`09-tb6612fng-dual-motor-driver`](./09-tb6612fng-dual-motor-driver/) |
 
 ---
 
