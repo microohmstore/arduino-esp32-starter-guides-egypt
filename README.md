@@ -64,3 +64,19 @@ Found a bug or want to contribute an Arabic/English university lab example? Open
 - **Store (EN / AR):** [microohm-eg.com](https://microohm-eg.com) | [microohm-eg.com/ar/](https://microohm-eg.com/ar/)
 - **Cairo Pickup Branch:** 31 Selim El-Awal St., 2nd Floor, Sanad Tower, Hadayek El Zaitoun, Cairo
 - **License:** MIT
+---
+
+## 📖 Micro Ohm Bilingual Engineering Blog & Official Channels
+
+Read our deep Arabic & English hardware guides (wiring tables, comparisons, and FAQs) linked directly to live Cairo stock:
+
+- 🌐 **Engineering Blog (EN / AR):** [microohm-eg.com/blog/](https://microohm-eg.com/blog/) | [microohm-eg.com/ar/blog/](https://microohm-eg.com/ar/blog/)
+- 📱 **All Official Social Media Channels:** [microohm-eg.com/social-media/](https://microohm-eg.com/social-media/) *(Facebook, Instagram, Threads, Telegram, YouTube, LinkedIn, TikTok, WhatsApp & Cairo Maps)*
+- 🌟 **Complete Guide to Micro Ohm Electronics (Egypt):** [Read Guide](https://microohm-eg.com/micro-ohm-electronics-complete-guide-egypt/)
+- ⚡ **ESP32-C6 SuperMini (Wi-Fi 6 + Zigbee + Matter):** [Read Guide](https://microohm-eg.com/esp32-c6-supermini-wifi6-zigbee-guide/)
+- 🧠 **ESP32-S3 SuperMini (2MB PSRAM + Edge AI):** [Read Guide](https://microohm-eg.com/esp32-s3-supermini-2mb-psram-guide/)
+- 🚀 **ESP32-P4 + C6 Core Module (400MHz RISC-V):** [Read Guide](https://microohm-eg.com/esp32-p4-core-module-wifi6-edge-ai-guide/)
+- 🤖 **TB6612FNG vs L298N Motor Driver Comparison:** [Read Guide](https://microohm-eg.com/tb6612fng-vs-l298n-motor-driver-guide/)
+- 🔋 **FNIRSI SWM-10 Spot Welder (18650 Packs):** [Read Guide](https://microohm-eg.com/fnirsi-swm-10-portable-spot-welder-18650-guide/)
+- 🔥 **OSS TEAM T12-D+ (72W) Digital Soldering Station:** [Read Guide](https://microohm-eg.com/oss-team-t12-d-plus-72w-soldering-station-guide/)
+- 🔧 **CJ-019X (60W) Electric Desoldering Pump:** [Read Guide](https://microohm-eg.com/electric-desoldering-pump-cj-019x-guide/)
